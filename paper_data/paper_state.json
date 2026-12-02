@@ -6,19 +6,19 @@
       "entry": 1714.9,
       "entry_date": "2026-07-29",
       "stop": 1539.68,
-      "last_price": 2071.0
+      "last_price": 2082.0
     },
     "KOTAKBANK": {
       "shares": 9,
       "entry": 494.2,
       "entry_date": "2026-11-16",
       "stop": 462.65,
-      "last_price": 500.0
+      "last_price": 519.7
     }
   },
   "start_date": "2026-06-12",
   "start_nifty": 22599.80078125,
-  "last_run": "2026-11-27",
+  "last_run": "2026-12-01",
   "n_closed": 3,
   "wins": 0,
   "equity_history": [
@@ -571,11 +571,16 @@
       "2026-11-27",
       10038.65,
       10597.15
+    ],
+    [
+      "2026-12-01",
+      10237.95,
+      10729.65
     ]
   ],
   "last_actions": [],
   "last_regime": true,
-  "last_idx": 23949.35,
-  "last_idx_ma": 22812.0,
-  "last_asof": "2026-11-27"
+  "last_idx": 24248.8,
+  "last_idx_ma": 22820.46,
+  "last_asof": "2026-12-01"
 }
