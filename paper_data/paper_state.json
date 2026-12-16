@@ -13,12 +13,12 @@
       "entry": 494.2,
       "entry_date": "2026-11-16",
       "stop": 462.65,
-      "last_price": 522.4
+      "last_price": 516.2
     }
   },
   "start_date": "2026-06-12",
   "start_nifty": 22599.80078125,
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "n_closed": 3,
   "wins": 0,
   "equity_history": [
@@ -616,11 +616,16 @@
       "2026-12-14",
       10671.25,
       10718.28
+    ],
+    [
+      "2026-12-15",
+      10615.45,
+      10708.28
     ]
   ],
   "last_actions": [],
   "last_regime": true,
-  "last_idx": 24223.1,
-  "last_idx_ma": 22846.9,
-  "last_asof": "2026-12-14"
+  "last_idx": 24200.5,
+  "last_idx_ma": 22851.41,
+  "last_asof": "2026-12-15"
 }
